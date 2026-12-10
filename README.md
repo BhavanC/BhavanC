@@ -25,7 +25,7 @@ Reports for all of my work are available on my portfolio, linked at the bottom �
 
 - 🌏 From Chennai, now living in Germany
 - 🇩🇪 Learning German, A2 so far
-- 🛠️ Building a free MATLAB & Simulink workshop for students. You can request access from my portfolio, linked at the bottom 👇
+- 🛠️ Building a free MATLAB & Simulink workshop for students. Request access through my portfolio, linked at the bottom 👇
 
 #### Find Me
 
