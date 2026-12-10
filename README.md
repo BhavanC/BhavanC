@@ -6,16 +6,12 @@ I mostly work on control software for electric vehicles: MATLAB/Simulink, Statef
 
 I'm finishing my M.Sc. in Commercial Vehicle Technology at RPTU Kaiserslautern-Landau and exploring e-mobility roles.
 
----
-
 ## Tools & Tech
 
 - MATLAB, Simulink, Stateflow
 - Python for automating data work
 - Battery modelling, BMS and vehicle control unit logic
 - Neural networks and reinforcement learning for motor control
-
----
 
 ## Things I've Worked On
 
@@ -26,8 +22,6 @@ I'm finishing my M.Sc. in Commercial Vehicle Technology at RPTU Kaiserslautern-L
 
 Reports for all of these are on my [portfolio](https://bhavanc.github.io/portfolio/).
 
----
-
 ## A Bit About Me
 
 - 🌏 From Chennai, now living in Germany
@@ -35,10 +29,8 @@ Reports for all of these are on my [portfolio](https://bhavanc.github.io/portfol
 - 🛠️ Building a free MATLAB & Simulink workshop for students. You can request access from my [portfolio](https://bhavanc.github.io/portfolio/#workshop)
 - 🏎️ Started out designing suspension for Team Evega Racing
 
----
-
 ## Find Me
 
 - [Portfolio](https://bhavanc.github.io/portfolio/)
 - [LinkedIn](https://www.linkedin.com/in/bhavan-chithambaram)
-- Email: bhavanchithambaram@gmail.com
+- bhavanchithambaram@gmail.com
