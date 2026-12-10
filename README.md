@@ -22,14 +22,14 @@ I'm finishing my M.Sc. in Commercial Vehicle Technology at RPTU Kaiserslautern-L
 
 Reports for all of these are on my [portfolio](https://bhavanc.github.io/portfolio/).
 
-##### A Bit About Me
+#### A Bit About Me
 
 - 🌏 From Chennai, now living in Germany
 - 🇩🇪 Learning German, A2 so far
 - 🛠️ Building a free MATLAB & Simulink workshop for students. You can request access from my [portfolio](https://bhavanc.github.io/portfolio/#workshop)
 - 🏎️ Started out designing suspension for Team Evega Racing
 
-##### Find Me
+#### Find Me
 
 - [Portfolio](https://bhavanc.github.io/portfolio/)
 - [LinkedIn](https://www.linkedin.com/in/bhavan-chithambaram)
